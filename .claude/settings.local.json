@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(ls \"D:/VPN/Dit/Git/\" 2>&1)",
+      "Read(//d/VPN/Dit/Git/**)",
+      "Bash(\"D:/VPN/Dit/Git/bin/git.exe\" --version)",
+      "Bash(\"D:/VPN/Dit/Git/cmd/git.exe\" --version)",
+      "Bash(git --version)"
+    ]
+  }
+}
